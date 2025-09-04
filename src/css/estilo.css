@@ -1,0 +1,209 @@
+/* Estilos Gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+h1 {
+    text-align: center;
+    color: #4a4a4a;
+    margin-bottom: 25px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Estilo do Resumo */
+.summary {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    flex-wrap: wrap;
+    background-color: #e9e9e9;
+}
+
+/* Estilo do Formulário */
+#expense-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    background-color: #e9e9e9;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#expense-form input, #expense-form select, #expense-form button {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    flex-grow: 1;
+    min-width: 120px;
+}
+
+#expense-form button {
+    background-color: #5cb85c; /* Verde padrão para adicionar */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#expense-form button:hover {
+    background-color: #4cae4c;
+}
+
+/* Estilo para agrupar as tabelas */
+.table-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.table-group > div {
+    flex: 1;
+    min-width: 300px;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que o border-radius funcione com a tabela */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Estilo da Tabela */
+.table-container {
+    overflow-x: auto;
+    border: 1px solid #ccc; /* Borda geral para o container da tabela */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #e0e0e0; /* Borda mais suave para as células */
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.delete-btn {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: #c9302c;
+}
+
+.saldo-positivo {
+    color: #28a745; /* Verde mais forte */
+    font-weight: bold;
+}
+
+.saldo-negativo {
+    color: #dc3545; /* Vermelho mais forte */
+    font-weight: bold;
+}
+
+/* Estilos Específicos para Receita (Verde) */
+.receita-table-container {
+    border-color: #28a745; /* Borda verde para o container */
+}
+.receita-table-container h2 {
+    background-color: #28a745; /* Fundo verde para o título */
+    color: white;
+    padding: 10px 0;
+    margin: 0;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+.receita-table-container thead th {
+    background-color: #28a745; /* Fundo verde para o cabeçalho da tabela */
+    color: white;
+}
+
+/* Estilos Específicos para Despesa (Laranja) */
+.despesa-table-container {
+    border-color: #ff7707; /* Borda laranja para o container */
+}
+.despesa-table-container h2 {
+    background-color: #ff7707; /* Fundo laranja para o título */
+    color: #333; /* Cor do texto escuro para contraste */
+    padding: 10px 0;
+    margin: 0;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+.despesa-table-container thead th {
+    background-color: #ff7707; /* Fundo laranja para o cabeçalho da tabela */
+    color: #333; /* Cor do texto escuro para contraste */
+}
+
+
+/* Media Queries para Responsividade */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    .summary {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .summary p {
+        margin: 5px 0;
+    }
+
+    #expense-form {
+        flex-direction: column;
+    }
+    
+    .table-group {
+        flex-direction: column;
+    }
+
+    .table-group > div {
+        min-width: unset; /* Remove o min-width para telas pequenas */
+    }
+}

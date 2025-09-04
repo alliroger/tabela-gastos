@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planilha de Despesas</title>
+    <link rel="stylesheet" href="./src/css/estilo.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Controle de Gastos</h1>
+
+        <div class="summary">
+            <p>Total de Receitas: <span id="total-receitas">R$ 0,00</span></p>
+            <p>Total de Despesas: <span id="total-despesas">R$ 0,00</span></p>
+            <p>Saldo: <span id="saldo">R$ 0,00</span></p>
+        </div>
+        
+        <form id="expense-form">
+            <input type="text" id="descricao" placeholder="Descrição" required>
+            <input type="number" id="valor" placeholder="Valor" step="0.01" required>
+            <select id="tipo" required>
+                <option value="despesa">Despesa</option>
+                <option value="receita">Receita</option>
+            </select>
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <div class="table-group">
+            <div class="table-container despesa-table-container">
+                <h2>Despesas</h2>
+                <table id="despesa-table">
+                    <thead>
+                        <tr>
+                            <th>Descrição</th>
+                            <th>Valor</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+            
+            <div class="table-container receita-table-container">
+                <h2>Receitas</h2>
+                <table id="receita-table">
+                    <thead>
+                        <tr>
+                            <th>Descrição</th>
+                            <th>Valor</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="./src/js/script.js"></script>
+</body>
+</html>
